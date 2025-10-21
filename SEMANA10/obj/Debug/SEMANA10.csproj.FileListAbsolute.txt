@@ -1,0 +1,11 @@
+C:\Users\UPN\Desktop\ejercicio_t2_semana10\SEMANA10\bin\Debug\SEMANA10.exe.config
+C:\Users\UPN\Desktop\ejercicio_t2_semana10\SEMANA10\bin\Debug\SEMANA10.exe
+C:\Users\UPN\Desktop\ejercicio_t2_semana10\SEMANA10\bin\Debug\SEMANA10.pdb
+C:\Users\UPN\Desktop\ejercicio_t2_semana10\SEMANA10\bin\Debug\Biblioteca.dll
+C:\Users\UPN\Desktop\ejercicio_t2_semana10\SEMANA10\bin\Debug\Biblioteca.pdb
+C:\Users\UPN\Desktop\ejercicio_t2_semana10\SEMANA10\obj\Debug\SEMANA10.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\ejercicio_t2_semana10\SEMANA10\obj\Debug\SEMANA10.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\ejercicio_t2_semana10\SEMANA10\obj\Debug\SEMANA10.csproj.Up2Date
+C:\Users\UPN\Desktop\ejercicio_t2_semana10\SEMANA10\obj\Debug\SEMANA10.exe
+C:\Users\UPN\Desktop\ejercicio_t2_semana10\SEMANA10\obj\Debug\SEMANA10.pdb
+C:\Users\UPN\Desktop\ejercicio_t2_semana10\SEMANA10\obj\Debug\SEMANA10.exe.config
